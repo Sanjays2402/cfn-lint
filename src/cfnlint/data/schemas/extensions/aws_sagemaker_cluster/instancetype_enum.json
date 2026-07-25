@@ -402,6 +402,13 @@
  },
  "ap-south-2": {
   "enum": [
+   "ml.c5.12xlarge",
+   "ml.c5.18xlarge",
+   "ml.c5.24xlarge",
+   "ml.c5.2xlarge",
+   "ml.c5.4xlarge",
+   "ml.c5.9xlarge",
+   "ml.c5.xlarge",
    "ml.c6g.12xlarge",
    "ml.c6g.16xlarge",
    "ml.c6g.2xlarge",
@@ -427,7 +434,23 @@
    "ml.c8g.8xlarge",
    "ml.c8g.large",
    "ml.c8g.medium",
-   "ml.c8g.xlarge"
+   "ml.c8g.xlarge",
+   "ml.g6.12xlarge",
+   "ml.g6.16xlarge",
+   "ml.g6.24xlarge",
+   "ml.g6.2xlarge",
+   "ml.g6.48xlarge",
+   "ml.g6.4xlarge",
+   "ml.g6.8xlarge",
+   "ml.g6.xlarge",
+   "ml.m5.12xlarge",
+   "ml.m5.16xlarge",
+   "ml.m5.24xlarge",
+   "ml.m5.2xlarge",
+   "ml.m5.4xlarge",
+   "ml.m5.8xlarge",
+   "ml.m5.xlarge",
+   "ml.t3.xlarge"
   ]
  },
  "ap-southeast-1": {
